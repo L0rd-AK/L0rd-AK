@@ -1,74 +1,98 @@
+<div align="center">
+
 # Amit Kumar Ghosh
-<div align="center">
-    <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Amit+Kumar+Ghosh!;" />
+
+**Full-Stack Developer and Machine Learning Researcher**<br/>
+Trainee Programmer at CSL Software Resources Ltd., Dhaka, Bangladesh
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+fast%2C+responsive+apps+with+Next.js+and+React;Researching+computer+vision+for+disease+detection;2000%2B+competitive+programming+problems+solved" alt="Building fast, responsive apps with Next.js and React. Researching computer vision for disease detection. 2000+ competitive programming problems solved." />
+
+<a href="https://amitkumarghosh.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/amit-kumar-ghosh-41a602215"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:amitkumar89155@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://codeforces.com/profile/lord_ak"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" /></a>
+<a href="https://leetcode.com/lord-ak"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+
+<img src="https://komarev.com/ghpvc/?username=l0rd-ak&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+
 </div>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=l0rd-ak&label=Profile%20views&color=0e75b6&style=flat)](https://github.com/l0rd-ak)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Site-blue)](https://amitkumarghosh.vercel.app)
-[![Email](https://img.shields.io/badge/Email-Contact%20Me-red)](mailto:amitkumar89155@gmail.com)
+---
 
-## 👨‍💻 About Me
+## About me
 
-I'm a passionate Full-Stack Developer from Bangladesh. I turn complex problems into simple, beautiful, and intuitive solutions… and, when possible, into cash.
+I'm a Computer Science and Engineering graduate from Daffodil International University and a Trainee Programmer at **CSL Software Resources Ltd.** I build responsive, production-ready web applications with **React, Next.js and TypeScript**, turning UI/UX designs into clean, maintainable code. Alongside development, I do applied machine learning research in computer vision and medical diagnosis, with five published papers so far.
 
-- 🔭 I'm currently working on improving my full-stack development skills
-- 🌱 Learning **Next.js**, **TypeScript**, and **Redux**
-- 💬 Ask me about **React**, **C**, **C++**, **Python**
-- 👨‍💻 Check out my portfolio: [Portfolio Website](https://amitkumarghosh.vercel.app)
-- 📫 Reach me at: amitkumar89155@gmail.com
+- **Currently:** Trainee Programmer at CSL Software Resources Ltd. (since February 2026)
+- **Building with:** Next.js (SSR, SSG, API Routes), React, TypeScript, Redux Toolkit, Node.js and MongoDB
+- **Researching:** Deep learning, computer vision and graph neural networks for automated disease detection
+- **Problem solving:** 2000+ problems solved across Codeforces, LeetCode, CodeChef, Beecrowd and AtCoder
+- **Reach me at:** [amitkumar89155@gmail.com](mailto:amitkumar89155@gmail.com)
 
-## 🛠️ Tech Stack
+## Tech stack
 
-### 💻 Programming Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+| Area | Technologies |
+|:--|:--|
+| **Languages** | <img src="https://skillicons.dev/icons?i=c,cpp,java,py,js,ts" alt="C, C++, Java, Python, JavaScript, TypeScript" /> |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,materialui,bootstrap,html,css" alt="React, Next.js, Redux, Tailwind CSS, Material UI, Bootstrap, HTML5, CSS3" /> |
+| **Backend and databases** | <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase" alt="Node.js, Express.js, MongoDB, PostgreSQL, Firebase" /> |
+| **Machine learning** | <img src="https://skillicons.dev/icons?i=py,opencv" alt="Python, OpenCV" /><br/>YOLOv8, ConvNeXt, graph attention networks |
+| **Tools** | <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,figma,arduino" alt="Git, GitHub, VS Code, Vercel, Figma, Arduino" /> |
+| **Integrations** | REST APIs, Stripe, SSLCommerz, Firebase Auth (OAuth), Zod |
 
-### 🌐 Frontend Development
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Material UI](https://img.shields.io/badge/Material--UI-0081CB?style=for-the-badge&logo=material-ui&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+## Experience and education
 
-### 🔧 Backend Development
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+- **Trainee Programmer**, CSL Software Resources Ltd. (February 2026 to present)
+- **B.Sc. in Computer Science and Engineering**, Daffodil International University (2022 to 2025), CGPA 3.82/4.00, Dean's List Award for Academic Excellence (2023)
 
-### 🛠️ Other Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=OpenCV&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+## Featured projects
 
-## 🤝 Connect with Me
+<!-- Replace each # below with the repository and live site URLs for that project. -->
 
-<p align="left">
-    <a href="https://linkedin.com/in/amit-kumar-ghosh-41a602215" target="_blank">
-        <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin"/>
-    </a>
-    <a href="https://fb.com/mr.troglodyte" target="_blank">
-        <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="facebook"/>
-    </a>
-    <a href="https://codeforces.com/profile/lord_ak" target="_blank">
-        <img src="https://img.shields.io/badge/Codeforces-445f9d?style=for-the-badge&logo=Codeforces&logoColor=white" alt="codeforces"/>
-    </a>
-    <a href="https://www.leetcode.com/lord-ak" target="_blank">
-        <img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=#d16c06" alt="leetcode"/>
-    </a>
-</p>
+| Project | What it does | Built with | Links |
+|:--|:--|:--|:--|
+| **IELTS Pro** | IELTS practice platform covering Speaking, Writing, Reading and Listening, with exam-style workflows, AI-assisted instant feedback and saved progress across sessions. | Next.js, TypeScript, Tailwind CSS, Firebase | [Code](#) / [Live](#) |
+| **MedLab** | Healthcare services marketplace for patients, doctors and diagnostic centres, with role-based access control, Stripe payments and an admin dashboard. | React, Node.js, Express, MongoDB, Stripe | [Code](#) / [Live](#) |
+| **JobDoc** | Job marketplace where users browse listings, post jobs and apply, with sign-in through multiple OAuth providers. | React, Node.js, Express, MongoDB, Firebase | [Code](#) / [Live](#) |
+| **Campers Shop** | Mobile-first camping store with product search, filters, cart and checkout. | React, Tailwind CSS, DaisyUI | [Live](#) |
+| **Veil Wedding Portal** | Wedding-planning website with a responsive layout for desktop, tablet and mobile. | React, Tailwind CSS, DaisyUI | [Live](#) |
 
-## 📊 GitHub Statistics
+## Research
+
+My research focuses on machine learning for healthcare and agriculture: medical risk prediction, cerebral stroke detection, and plant leaf disease detection using YOLOv8, coordinate attention and graph neural networks.
+
+1. **Adaptive Explanation-Aware Stacking for Cervical Cancer Risk Prediction**<br/>
+   *Advances in Intelligent Systems Research*, 2026. [DOI: 10.2991/978-94-6239-664-7_18](https://doi.org/10.2991/978-94-6239-664-7_18)
+2. **High-Accuracy 3-Class Cerebral Stroke Detection Using ConvNeXt: An End-to-End Vision Pipeline**<br/>
+   *Advances in Intelligent Systems Research*, 2026. [DOI: 10.2991/978-94-6239-664-7_11](https://doi.org/10.2991/978-94-6239-664-7_11)
+3. **YOLOE3CA: An Ensemble YOLOv8 Framework with Coordinate Attention for Automated Detection of Karanda (*Carissa carandas*) Leaf Diseases**<br/>
+   *Advances in Intelligent Systems Research*, 2026. [DOI: 10.2991/978-94-6239-664-7_59](https://doi.org/10.2991/978-94-6239-664-7_59)
+4. **Machine Learning-Based Typhoid Prediction Using Clinical Data**<br/>
+   *IEEE RAAICON*, 2025. [DOI: 10.1109/raaicon69033.2025.11502444](https://doi.org/10.1109/raaicon69033.2025.11502444)
+5. **Lightweight Graph Attention Network-Based Framework for Intelligent Frangipani Leaf Disease Classification** (co-author)<br/>
+   *IEEE ICECTE*, 2026. [DOI: 10.1109/icecte69292.2026.11429347](https://doi.org/10.1109/icecte69292.2026.11429347)
+
+## Competitive programming
+
+| Platform | Highest rank | Max rating | Problems solved |
+|:--|:--|:--|:--|
+| [Codeforces](https://codeforces.com/profile/lord_ak) | Pupil | 1215 | 1044+ |
+| [LeetCode](https://leetcode.com/lord-ak) | | 1470 (contest) | 194 |
+| CodeChef | 2 Star | 1559 | 114 |
+| Beecrowd | | | 238 |
+
+**Highlights**
+
+- Participant, ICPC Asia Dhaka Regional Contest 2024 (Preliminary)
+- 6th place, DIU DataThon (2024)
+- DIU Unlock The Algorithm Programming Contest (2023), DIU Spring TAKEOFF (2023), DIU Fall TAKEOFF (2022)
+- Associate Member, DIU Computer and Programming Club (2022 to 2025)
+
+## GitHub activity
 
 <div align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs?username=l0rd-ak&show_icons=true&locale=en&layout=compact&theme=dark" alt="Most Used Languages" />
-</div>
-<div align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=l0rd-ak&show_icons=true&locale=en&theme=dark" alt="GitHub Stats" />
-</div>
-<div align="center">
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=l0rd-ak&theme=dark" alt="GitHub Streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=l0rd-ak&show_icons=true&hide_border=true&count_private=true&theme=dark" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs?username=l0rd-ak&layout=compact&hide_border=true&langs_count=8&theme=dark" alt="Most used languages" />
+  <br/><br/>
+  <img src="https://streak-stats.demolab.com?user=l0rd-ak&hide_border=true&theme=dark" alt="GitHub contribution streak" />
 </div>
