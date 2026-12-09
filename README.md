@@ -3,7 +3,7 @@
 # Amit Kumar Ghosh
 
 **Full-Stack Developer and Machine Learning Researcher**<br/>
-Trainee Programmer at CSL Software Resources Ltd., Dhaka, Bangladesh
+Programmer at CSL Software Resources Ltd., Dhaka, Bangladesh
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+fast%2C+responsive+apps+with+Next.js+and+React;Researching+computer+vision+for+disease+detection;2000%2B+competitive+programming+problems+solved" alt="Building fast, responsive apps with Next.js and React. Researching computer vision for disease detection. 2000+ competitive programming problems solved." />
 
@@ -23,7 +23,7 @@ Trainee Programmer at CSL Software Resources Ltd., Dhaka, Bangladesh
 
 I'm a Computer Science and Engineering graduate from Daffodil International University and a Trainee Programmer at **CSL Software Resources Ltd.** I build responsive, production-ready web applications with **React, Next.js and TypeScript**, turning UI/UX designs into clean, maintainable code. Alongside development, I do applied machine learning research in computer vision and medical diagnosis, with five published papers so far.
 
-- **Currently:** Trainee Programmer at CSL Software Resources Ltd. (since February 2026)
+- **Currently:** Programmer(Development Team) at CSL Software Resources Ltd. (since February 2026)
 - **Building with:** Next.js (SSR, SSG, API Routes), React, TypeScript, Redux Toolkit, Node.js and MongoDB
 - **Researching:** Deep learning, computer vision and graph neural networks for automated disease detection
 - **Problem solving:** 2000+ problems solved across Codeforces, LeetCode, CodeChef, Beecrowd and AtCoder
